@@ -4,3 +4,5 @@ devcontainer-lock.json
 *_pycache_*
 settings.json
 chroma_db/*
+data/pokeapi/*
+.DS_Store
