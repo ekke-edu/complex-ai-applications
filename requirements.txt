@@ -5,8 +5,16 @@ pydantic>=2.8.0          # Adatvalidációs és típusellenőrző könyvtár (a 
 tenacity>=0.20.0          # Aszinkron retry mechanizmus a külső API hívásokhoz
 
 # === AI & VEKTOR ADATBÁZIS ===
-google-genai>=0.1.0      # A hivatalos, modern SDK a Google Gemini modellek kezeléséhez
+groq>=1.0.0              # A hivatalos Groq SDK a szöveges és képes modellekhez
+fastembed>=0.7.0         # Helyben futó, többnyelvű embedding modell (a Groq nem ad ilyet)
 chromadb>=0.5.0          # Vektor-adatbázis dokumentumok tárolásához és RAG-alapú kereséshez
+
+# === KÉPEK ===
+pillow>=10.4.0           # Feltöltött képek ellenőrzése és átméretezése
+python-multipart>=0.0.9  # Fájlfeltöltés fogadása a FastAPI-ban
+
+# === DIAGNOSZTIKA ===
+httpx>=0.27.0            # Aszinkron HTTP kérések a Prometheus és a Grafana felé
 
 # === UI & KOMMUNIKÁCIÓ ===
 streamlit>=1.37.0        # Gyors frontend keretrendszer az MI alkalmazás webes felületéhez
@@ -24,3 +32,7 @@ streamlit-agraph==0.0.45 # Streamlit komponens a gráfok vizualizációjához
 
 # === MLOPS & OBSERVABILITY ===
 prometheus-fastapi-instrumentator>=7.0.0
+
+# === TESZTELÉS ===
+pytest>=8.3.0
+pytest-asyncio>=0.24.0
